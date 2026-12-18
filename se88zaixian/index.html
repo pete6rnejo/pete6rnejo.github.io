@@ -1,0 +1,792 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>色88_色88在线影视_色88高清视频</title>
+<meta name="description" content="色88在线影视平台，提供色88高清视频、色88在线观看与色88影视资源分类浏览，页面简洁易用，支持移动端适配与快速检索。">
+<meta name="keywords" content="色88,色88在线影视,色88高清视频,在线影视">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#6d28d9;
+  --brand-2:#a855f7;
+  --brand-3:#ede9fe;
+  --ink:#1f1b2d;
+  --ink-2:#4b4660;
+  --muted:#6f6a80;
+  --line:#e6e2ef;
+  --bg:#fbfaff;
+  --card:#ffffff;
+  --ok:#0f9d76;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",Arial,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font:inherit;cursor:pointer;}
+.container{width:min(1180px,92vw);margin:0 auto;}
+.section{padding:clamp(2.4rem,5vw,4.5rem) 0;}
+.section-head{margin-bottom:1.6rem;}
+.section-head h2{
+  font-size:clamp(1.35rem,2.4vw,2rem);
+  margin:0 0 .4rem;
+  letter-spacing:.02em;
+}
+.section-head p{margin:0;color:var(--muted);font-size:.98rem;}
+.tag{
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:var(--brand-3);color:var(--brand);
+  border-radius:999px;padding:.25rem .8rem;
+  font-size:.82rem;font-weight:600;margin-bottom:.6rem;
+}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  backdrop-filter:blur(12px);
+  background:rgba(251,250,255,.86);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.22rem;letter-spacing:.04em;color:var(--brand);}
+.logo-mark{
+  width:2.2rem;height:2.2rem;border-radius:.7rem;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+  box-shadow:0 6px 18px rgba(109,40,217,.28);
+}
+.nav-toggle{
+  display:inline-flex;flex-direction:column;gap:.28rem;
+  background:var(--card);border:1px solid var(--line);border-radius:.7rem;padding:.6rem .65rem;
+}
+.nav-toggle span{display:block;width:1.25rem;height:2px;background:var(--ink);border-radius:2px;}
+.nav-menu{display:none;position:absolute;left:0;right:0;top:100%;background:var(--card);border-bottom:1px solid var(--line);padding:.5rem 4vw 1rem;}
+.nav-menu.open{display:block;}
+.nav-menu ul{list-style:none;margin:0;padding:0;display:grid;gap:.2rem;}
+.nav-menu a{display:block;padding:.7rem .4rem;border-radius:.6rem;font-weight:600;color:var(--ink-2);}
+.nav-menu a:hover,.nav-menu a:focus-visible{background:var(--brand-3);color:var(--brand);outline:none;}
+/* hero */
+.hero{position:relative;padding:clamp(2rem,6vw,4.2rem) 0 clamp(2rem,5vw,3.4rem);}
+.hero::before{
+  content:"";position:absolute;inset:0;z-index:-1;
+  background:
+    radial-gradient(60vw 40vw at 12% 8%,rgba(168,85,247,.16),transparent 60%),
+    radial-gradient(50vw 36vw at 92% 0%,rgba(109,40,217,.14),transparent 62%),
+    linear-gradient(180deg,#fbfaff,#f3effc);
+}
+.hero-grid{display:grid;gap:2rem;align-items:center;}
+.hero h1{font-size:clamp(1.7rem,4.6vw,3rem);line-height:1.28;margin:.4rem 0 .9rem;letter-spacing:.01em;}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--brand),var(--brand-2));-webkit-background-clip:text;background-clip:text;color:transparent;}
+.hero p{color:var(--ink-2);font-size:clamp(.95rem,1.5vw,1.06rem);margin:0 0 1.4rem;max-width:56ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.3rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.72rem 1.25rem;border-radius:.85rem;font-weight:700;
+  border:1px solid transparent;transition:.22s transform,.22s box-shadow,.22s background;
+}
+.btn:focus-visible{outline:3px solid rgba(109,40,217,.35);outline-offset:2px;}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 10px 26px rgba(109,40,217,.28);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(109,40,217,.34);}
+.btn-ghost{background:var(--card);border-color:var(--line);color:var(--ink);}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px);}
+.hero-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem;}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:1rem;padding:.9rem 1rem;}
+.stat strong{display:block;font-size:1.3rem;color:var(--brand);}
+.stat span{font-size:.84rem;color:var(--muted);}
+.hero-visual{border-radius:1.4rem;overflow:hidden;border:1px solid var(--line);box-shadow:0 24px 60px rgba(31,27,45,.14);}
+.hero-visual img{width:100%;aspect-ratio:16/11;object-fit:cover;}
+/* search & filters */
+.controls{
+  display:grid;gap:1rem;background:var(--card);border:1px solid var(--line);
+  border-radius:1.2rem;padding:1rem;margin-bottom:1.6rem;
+  box-shadow:0 12px 30px rgba(31,27,45,.05);
+}
+.search-row{display:flex;flex-wrap:wrap;gap:.7rem;}
+.search-row input{
+  flex:1 1 240px;min-width:0;padding:.75rem 1rem;border-radius:.8rem;
+  border:1px solid var(--line);background:#fdfcff;color:var(--ink);font-size:.98rem;
+}
+.search-row input:focus{outline:2px solid rgba(109,40,217,.28);border-color:var(--brand);}
+.filter-row{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem .9rem;border-radius:999px;font-size:.86rem;font-weight:600;
+  transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip.active,.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.chip:focus-visible{outline:3px solid rgba(109,40,217,.3);outline-offset:1px;}
+.result-tip{font-size:.86rem;color:var(--muted);margin:0;}
+/* cards */
+.grid{display:grid;gap:1.2rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:1.1rem;overflow:hidden;
+  display:flex;flex-direction:column;transition:.24s transform,.24s box-shadow,.24s border-color;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 42px rgba(31,27,45,.1);border-color:#d9cff5;}
+.card-thumb{position:relative;}
+.card-thumb img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:.35s transform;}
+.card:hover .card-thumb img{transform:scale(1.04);}
+.badge{
+  position:absolute;left:.7rem;top:.7rem;
+  background:rgba(31,27,45,.78);color:#fff;font-size:.74rem;font-weight:700;
+  padding:.2rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-body h3{margin:0;font-size:1.06rem;line-height:1.5;}
+.card-body p{margin:0;color:var(--ink-2);font-size:.92rem;}
+.meta{display:flex;flex-wrap:wrap;gap:.6rem;color:var(--muted);font-size:.8rem;margin-top:auto;}
+.card-actions{display:flex;gap:.5rem;flex-wrap:wrap;padding-top:.35rem;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:.6rem;padding:.35rem .7rem;font-size:.82rem;font-weight:600;
+  display:inline-flex;align-items:center;gap:.35rem;transition:.18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand);}
+.mini-btn.liked{background:#f3e8ff;border-color:#c4a2f5;color:var(--brand);}
+.mini-btn.saved{background:#e6fbf4;border-color:#a8e8d3;color:var(--ok);}
+.mini-btn:focus-visible{outline:3px solid rgba(109,40,217,.3);outline-offset:1px;}
+.empty{
+  text-align:center;padding:2rem;border:1px dashed var(--line);border-radius:1rem;
+  color:var(--muted);background:#fff;
+}
+/* about / features */
+.split{display:grid;gap:2rem;align-items:center;}
+.feature-list{list-style:none;margin:0;padding:0;display:grid;gap:1rem;}
+.feature-list li{
+  background:var(--card);border:1px solid var(--line);border-radius:1rem;padding:1rem 1.1rem;
+  display:flex;gap:.9rem;align-items:flex-start;transition:.2s;
+}
+.feature-list li:hover{border-color:#d9cff5;transform:translateX(3px);}
+.feature-ico{
+  flex:0 0 2.3rem;height:2.3rem;border-radius:.7rem;display:grid;place-items:center;
+  background:var(--brand-3);color:var(--brand);font-weight:800;font-size:.9rem;
+}
+.feature-list h3{margin:0 0 .15rem;font-size:1rem;}
+.feature-list p{margin:0;color:var(--ink-2);font-size:.9rem;}
+.visual-card{border-radius:1.3rem;overflow:hidden;border:1px solid var(--line);box-shadow:0 18px 46px rgba(31,27,45,.12);}
+.visual-card img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+/* faq */
+.faq{display:grid;gap:.8rem;}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:1rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  font-weight:700;color:var(--ink);font-size:.98rem;
+}
+.faq-q:hover{color:var(--brand);}
+.faq-q:focus-visible{outline:3px solid rgba(109,40,217,.3);outline-offset:-3px;}
+.faq-q .sign{color:var(--brand);font-weight:800;transition:.2s transform;}
+.faq-item.open .faq-q .sign{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.92rem;}
+.faq-item.open .faq-a{display:block;}
+/* news */
+.news-list{display:grid;gap:1rem;}
+.news-item{
+  background:var(--card);border:1px solid var(--line);border-radius:1rem;padding:1.05rem 1.15rem;
+  display:grid;gap:.4rem;transition:.2s;
+}
+.news-item:hover{border-color:#d9cff5;box-shadow:0 12px 30px rgba(31,27,45,.07);}
+.news-item time{font-size:.78rem;color:var(--muted);}
+.news-item h3{margin:0;font-size:1.02rem;}
+.news-item p{margin:0;color:var(--ink-2);font-size:.9rem;}
+/* footer */
+.site-footer{background:#1f1b2d;color:#cfc9de;padding:2.6rem 0 1.6rem;margin-top:2rem;}
+.footer-grid{display:grid;gap:1.6rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#9a94ad;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:5.5rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.1rem;border-radius:.8rem;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:80;
+  box-shadow:0 14px 34px rgba(31,27,45,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:5vw;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:.9rem;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;border:0;
+  display:grid;place-items:center;font-size:1.1rem;opacity:0;pointer-events:none;
+  transition:.28s;z-index:60;box-shadow:0 12px 28px rgba(109,40,217,.32);
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(-2px);}
+.to-top:focus-visible{outline:3px solid rgba(109,40,217,.35);outline-offset:2px;}
+/* media */
+@media (min-width:768px){
+  .hero-stats{grid-template-columns:repeat(4,1fr);}
+  .grid.cols-2{grid-template-columns:repeat(2,1fr);}
+  .news-list{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:repeat(3,1fr);}
+}
+@media (min-width:1024px){
+  .nav-toggle{display:none;}
+  .nav-menu{
+    display:block;position:static;background:none;border:0;padding:0;width:auto;
+  }
+  .nav-menu ul{display:flex;gap:.3rem;}
+  .nav-menu a{padding:.5rem .85rem;}
+  .hero-grid{grid-template-columns:1.08fr .92fr;}
+  .grid.cols-2{grid-template-columns:repeat(3,1fr);}
+  .split{grid-template-columns:1fr 1fr;}
+  .news-list{grid-template-columns:repeat(3,1fr);}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="色88 首页">
+      <span class="logo-mark">色88</span>
+      <span>色88</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navMenu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-menu" id="navMenu" aria-label="主导航">
+      <ul>
+        <li><a href="#featured">色88精选</a></li>
+        <li><a href="#hub">色88栏目</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#news">色88资讯</a></li>
+        <li><a href="#contact">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="tag">色88 · 在线影视聚合</span>
+      <h1>色88在线影视，专注<em>高清视频</em>片库与高效检索</h1>
+      <p>色88把分散的影视资源整理成清晰分类，从新片速看到口碑榜单，都能在一个页面上完成筛选、搜索与收藏。页面以阅读舒适为先，暗色块配柔和紫，长时间浏览也不易疲劳。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#hub">进入色88片库</a>
+        <a class="btn btn-ghost" href="#guide">查看观看指南</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong>8600+</strong><span>收录影视条目</span></div>
+        <div class="stat"><strong>24 类</strong><span>题材分类维度</span></div>
+        <div class="stat"><strong>4K</strong><span>高清视频支持</span></div>
+        <div class="stat"><strong>3 秒</strong><span>平均检索响应</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=80" alt="色88在线影视页面中的影院银幕与观众席位场景" loading="eager" width="1200" height="825">
+    </div>
+  </div>
+</section>
+
+<section class="section" id="featured">
+  <div class="container">
+    <div class="section-head">
+      <span class="tag">色88精选</span>
+      <h2>色88本季精选片单</h2>
+      <p>按题材、热度与评分三个维度挑选，支持关键词即时过滤。点击下方按钮可以对内容点赞或收藏，状态会即时显示。</p>
+    </div>
+
+    <div class="controls">
+      <div class="search-row">
+        <input id="searchInput" type="search" placeholder="搜索色88的影片、导演或题材，例如：悬疑、自然" aria-label="搜索色88片库内容">
+        <button class="btn btn-primary" id="searchBtn" type="button">搜索</button>
+      </div>
+      <div class="filter-row" id="filterRow" role="group" aria-label="按题材筛选">
+        <button class="chip" data-cat="全部" aria-pressed="true">全部</button>
+        <button class="chip" data-cat="悬疑" aria-pressed="false">悬疑</button>
+        <button class="chip" data-cat="科幻" aria-pressed="false">科幻</button>
+        <button class="chip" data-cat="自然" aria-pressed="false">自然</button>
+        <button class="chip" data-cat="人文" aria-pressed="false">人文</button>
+        <button class="chip" data-cat="动画" aria-pressed="false">动画</button>
+      </div>
+      <p class="result-tip" id="resultTip" aria-live="polite">当前展示 6 部色88精选内容</p>
+    </div>
+
+    <div class="grid cols-2" id="cardGrid">
+      <article class="card" data-title="夜航灯塔" data-cat="悬疑" data-desc="海岛灯塔看守人卷入连环失踪案">
+        <div class="card-thumb">
+          <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=800&q=80" alt="色88悬疑片单《夜航灯塔》中的海岸灯塔夜景" loading="lazy" width="800" height="500">
+          <span class="badge">悬疑</span>
+        </div>
+        <div class="card-body">
+          <h3>夜航灯塔</h3>
+          <p>海岛灯塔看守人在风暴季发现记录本上的异常笔迹，一段被潮水掩盖的往事逐渐浮出水面。</p>
+          <div class="meta"><span>评分 9.1</span><span>108 分钟</span><span>高清修复</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button" data-count="128">♥ 点赞 128</button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-title="第七轨道" data-cat="科幻" data-desc="近地轨道空间站上的寂静危机">
+        <div class="card-thumb">
+          <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=800&q=80" alt="色88科幻片单《第七轨道》中的太空舱与星云画面" loading="lazy" width="800" height="500">
+          <span class="badge">科幻</span>
+        </div>
+        <div class="card-body">
+          <h3>第七轨道</h3>
+          <p>空间站轮换计划被迫中止，三名工程师必须在有限氧气中做出选择，冷静叙事与实景质感兼备。</p>
+          <div class="meta"><span>评分 8.7</span><span>124 分钟</span><span>杜比音效</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button" data-count="96">♥ 点赞 96</button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-title="苔原之歌" data-cat="自然" data-desc="极地苔原四季生态纪录">
+        <div class="card-thumb">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80" alt="色88自然纪录片《苔原之歌》中的晨雾山谷与苔原植被" loading="lazy" width="800" height="500">
+          <span class="badge">自然</span>
+        </div>
+        <div class="card-body">
+          <h3>苔原之歌</h3>
+          <p>跟随迁徙种群记录四个季节的地面变化，镜头克制，解说留白，适合在大屏上慢慢观看。</p>
+          <div class="meta"><span>评分 9.4</span><span>52 分钟×3</span><span>4K 高清视频</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button" data-count="215">♥ 点赞 215</button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-title="旧城手艺人" data-cat="人文" data-desc="记录六座城市的传统工艺">
+        <div class="card-thumb">
+          <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=800&q=80" alt="色88人文纪录片《旧城手艺人》中的手工作坊与工具" loading="lazy" width="800" height="500">
+          <span class="badge">人文</span>
+        </div>
+        <div class="card-body">
+          <h3>旧城手艺人</h3>
+          <p>六座城市的打铜、造纸与木刻匠人，用半年的跟拍呈现一门手艺在日常中的真实分量。</p>
+          <div class="meta"><span>评分 8.9</span><span>46 分钟</span><span>分集更新</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button" data-count="64">♥ 点赞 64</button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-title="纸飞机邮局" data-cat="动画" data-desc="小镇邮局里的手绘冒险">
+        <div class="card-thumb">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80" alt="色88动画片单《纸飞机邮局》中的手绘纸飞机与街巷" loading="lazy" width="800" height="500">
+          <span class="badge">动画</span>
+        </div>
+        <div class="card-body">
+          <h3>纸飞机邮局</h3>
+          <p>小镇邮局的实习生学会用纸飞机送信，柔和手绘风格与轻快配乐，适合全家一起观看。</p>
+          <div class="meta"><span>评分 8.6</span><span>92 分钟</span><span>国语配音</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button" data-count="141">♥ 点赞 141</button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-title="雨夜列车" data-cat="悬疑" data-desc="一列雨夜列车的密闭叙事">
+        <div class="card-thumb">
+          <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=800&q=80" alt="色88悬疑片单《雨夜列车》中的雨夜车厢与窗外灯火" loading="lazy" width="800" height="500">
+          <span class="badge">悬疑</span>
+        </div>
+        <div class="card-body">
+          <h3>雨夜列车</h3>
+          <p>暴雨导致列车临时停靠，八位乘客各怀心事，一节车厢成为推理谜面的全部舞台。</p>
+          <div class="meta"><span>评分 8.8</span><span>101 分钟</span><span>多语字幕</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button" data-count="173">♥ 点赞 173</button>
+            <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <div class="empty" id="emptyState" hidden>没有匹配到相关内容，请更换关键词或切换题材筛选。</div>
+  </div>
+</section>
+
+<section class="section" id="hub">
+  <div class="container">
+    <div class="section-head">
+      <span class="tag">色88栏目</span>
+      <h2>按观看需求组织的色88栏目结构</h2>
+      <p>色88把片库拆成更贴近使用习惯的栏目，找片时不必翻页太久，选片信息也更完整。</p>
+    </div>
+    <div class="split">
+      <div>
+        <ul class="feature-list">
+          <li>
+            <span class="feature-ico">新</span>
+            <div>
+              <h3>色88近期更新</h3>
+              <p>按上线时间排列，标注画质与字幕语言，方便判断是否值得占用一个晚上。</p>
+            </div>
+          </li>
+          <li>
+            <span class="feature-ico">榜</span>
+            <div>
+              <h3>色88口碑榜单</h3>
+              <p>结合评分与收藏量生成双榜，口碑榜偏深度，热度榜偏即看即走的选择。</p>
+            </div>
+          </li>
+          <li>
+            <span class="feature-ico">藏</span>
+            <div>
+              <h3>色88我的收藏</h3>
+              <p>收藏即标记，回到页面即可续看，状态保存在当前设备，不涉及账号体系的复杂流程。</p>
+            </div>
+          </li>
+          <li>
+            <span class="feature-ico">题</span>
+            <div>
+              <h3>色88专题合集</h3>
+              <p>围绕城市、季节与工艺等主题成组呈现，适合一次看完同一气质的作品。</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+      <div class="visual-card">
+        <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=1000&q=80" alt="色88栏目页中的影院放映厅与成排座椅全景" loading="lazy" width="1000" height="750">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="guide">
+  <div class="container">
+    <div class="section-head">
+      <span class="tag">观看指南</span>
+      <h2>色88高清视频观看指南</h2>
+      <p>从选片到播放，把常见环节说清楚，减少反复试错。以下内容按顺序阅读即可。</p>
+    </div>
+    <div class="grid cols-2">
+      <article class="card">
+        <div class="card-body">
+          <h3>一、先定题材再定片长</h3>
+          <p>时间紧张时优先选择 90 分钟以内的作品，周末则可以尝试三集纪录片。色88的卡片上直接标注片长与画质，减少点进去才后悔的情况。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <h3>二、用关键词缩小范围</h3>
+          <p>搜索框支持影片名、导演名与题材词混合输入，输入后列表会即时过滤并给出结果数量提示，避免空翻。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <h3>三、画质与音轨的取舍</h3>
+          <p>网络条件一般时，1080P 已能提供稳定体验；大屏设备建议开启 4K 片源，并确认字幕语言与音轨版本。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <h3>四、收藏与续看</h3>
+          <p>在卡片上点击收藏，按钮会变为已收藏状态并保留在本地。下次打开页面时可直接从收藏清单继续挑选。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <h3>五、移动端使用建议</h3>
+          <p>手机端导航折叠为菜单按钮，列表自动变为单列，图片按容器等比缩放，横屏观看时画面不被挤压。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <h3>六、页面可访问性</h3>
+          <p>所有交互控件保留键盘焦点样式，图片提供具体描述，色88在不支持特效的环境中同样可以完整浏览。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="container">
+    <div class="section-head">
+      <span class="tag">常见问题</span>
+      <h2>关于色88的常见问题</h2>
+      <p>点击问题可展开答案，再次点击收起。</p>
+    </div>
+    <div class="faq" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">色88的片库多久更新一次？<span class="sign">+</span></button>
+        <div class="faq-a">常规更新在每周固定时段进行，主题合集视内容完成度调整。页面上会标注条目上线时间与画质等级，便于判断是否为近期新增。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">搜索不到想看的内容怎么办？<span class="sign">+</span></button>
+        <div class="faq-a">可尝试更换题材词或使用更短的影片名关键词。筛选条件会与搜索框叠加生效，若结果过少，先切回“全部”再输入关键词。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">收藏状态会保存在哪里？<span class="sign">+</span></button>
+        <div class="faq-a">收藏状态保存在当前浏览器本地，同一设备同一浏览器再次访问时仍然可见；更换设备或清理浏览器数据后需要重新标记。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">页面在手机上显示不完整怎么办？<span class="sign">+</span></button>
+        <div class="faq-a">页面已按移动端优先设计，网格与图片均为流式适配。若显示异常，建议刷新或更换支持现代 CSS 的浏览器版本。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">色88的评分依据是什么？<span class="sign">+</span></button>
+        <div class="faq-a">评分综合剧作完成度、视听表现与观众反馈生成，仅作为选片参考。同一部作品在不同栏目中可能显示不同的热度与推荐理由。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="news">
+  <div class="container">
+    <div class="section-head">
+      <span class="tag">色88资讯</span>
+      <h2>色88近期动态与内容解析</h2>
+      <p>片库更新、专题策划与观看体验相关的说明都集中在这里。</p>
+    </div>
+    <div class="news-list">
+      <article class="news-item">
+        <time datetime="2026-12-01">2026 年 12 月 1 日</time>
+        <h3>冬季专题上线，自然题材扩容</h3>
+        <p>本轮新增极地与山地生态纪录片 12 部，统一提供 4K 片源，并在卡片上标注拍摄周期与解说语言。</p>
+      </article>
+      <article class="news-item">
+        <time datetime="2026-11-26">2026 年 11 月 26 日</time>
+        <h3>搜索体验优化，结果即时反馈</h3>
+        <p>搜索框与题材筛选现在可以叠加使用，输入过程中即可看到结果数量变化，减少无效点击。</p>
+      </article>
+      <article class="news-item">
+        <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+        <h3>悬疑专栏更新，聚焦密闭空间叙事</h3>
+        <p>新增列车、海岛与公寓三类场景作品，并配有一份题材说明，帮助观众在几秒内判断是否合口味。</p>
+      </article>
+      <article class="news-item">
+        <time datetime="2026-11-09">2026 年 11 月 9 日</time>
+        <h3>移动端适配调整说明</h3>
+        <p>导航改为折叠菜单，卡片间距与字号按屏幕宽度调整，横屏观看时画面比例保持不变。</p>
+      </article>
+      <article class="news-item">
+        <time datetime="2026-10-30">2026 年 10 月 30 日</time>
+        <h3>口碑榜更新规则调整</h3>
+        <p>榜单权重向完整观看率与收藏量倾斜，减少短期热度对排序的干扰，让长线优质内容更容易被看到。</p>
+      </article>
+      <article class="news-item">
+        <time datetime="2026-10-21">2026 年 10 月 21 日</time>
+        <h3>人文纪录片专题策划完成</h3>
+        <p>以传统工艺与城市记忆为主题，收录手工作坊与老街巷作品，并补充了拍摄地信息与镜头语言说明。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <div class="container">
+    <div class="section-head">
+      <span class="tag">关于我们</span>
+      <h2>关于色88平台</h2>
+      <p>色88是一套面向日常观看需求的内容聚合方案，强调检索效率、信息透明与页面体验的一致性。</p>
+    </div>
+    <div class="grid cols-2">
+      <article class="card">
+        <div class="card-body">
+          <h3>内容原则</h3>
+          <p>条目信息尽量一次给全：题材、片长、画质、字幕与评分集中呈现，不用二次点击才能判断。描述文字以可核对的信息为主，不做夸张评价。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <h3>体验原则</h3>
+          <p>页面加载优先保证首屏可读，图片采用延迟加载与响应式尺寸；交互控件保持明显焦点状态，移动端操作区域不小于常用触控尺寸。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <h3>内容合作</h3>
+          <p>欢迎片方与纪录片团队提供片源信息与授权说明，我们会在核对画质、时长与字幕情况后安排栏目上架与专题推荐。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h3>色88</h3>
+      <p style="margin:0;font-size:.9rem;color:#a9a3bd;">色88在线影视与高清视频聚合页面，提供清晰的栏目结构与便捷检索，让选片更轻松。</p>
+    </div>
+    <div>
+      <h3>快捷导航</h3>
+      <ul>
+        <li><a href="#featured">色88精选片单</a></li>
+        <li><a href="#hub">色88栏目结构</a></li>
+        <li><a href="#guide">高清视频观看指南</a></li>
+        <li><a href="#faq">色88常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>内容栏目</h3>
+      <ul>
+        <li><a href="#news">色88近期更新</a></li>
+        <li><a href="#news">色88口碑榜单</a></li>
+        <li><a href="#hub">色88主题合集</a></li>
+        <li><a href="#contact">关于色88平台</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 色88 · 内容以实际页面信息为准</span>
+    <span>色88在线影视 · 色88高清视频 · 色88栏目检索</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle=document.getElementById('navToggle');
+  var navMenu=document.getElementById('navMenu');
+  navToggle.addEventListener('click',function(){
+    var open=navMenu.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navMenu.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<1024){
+      navMenu.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1800);
+  }
+
+  // 搜索与筛选
+  var input=document.getElementById('searchInput');
+  var searchBtn=document.getElementById('searchBtn');
+  var chips=Array.prototype.slice.call(document.querySelectorAll('#filterRow .chip'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var tip=document.getElementById('resultTip');
+  var empty=document.getElementById('emptyState');
+  var currentCat='全部';
+
+  function applyFilter(){
+    var q=(input.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var title=(card.dataset.title||'').toLowerCase();
+      var desc=(card.dataset.desc||'').toLowerCase();
+      var cat=card.dataset.cat||'';
+      var matchQ=!q||title.indexOf(q)>-1||desc.indexOf(q)>-1||cat.toLowerCase().indexOf(q)>-1;
+      var matchC=currentCat==='全部'||cat===currentCat;
+      var ok=matchQ&&matchC;
+      card.style.display=ok?'':'none';
+      if(ok){shown++;}
+    });
+    tip.textContent='当前展示 '+shown+' 部色88精选内容';
+    empty.hidden=shown!==0;
+  }
+  input.addEventListener('input',applyFilter);
+  searchBtn.addEventListener('click',function(){
+    applyFilter();
+    showToast('已按“'+(input.value.trim()||'全部')+'”更新色88结果');
+  });
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');c.setAttribute('aria-pressed','false');});
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      currentCat=chip.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var count=parseInt(btn.dataset.count||'0',10);
+      var liked=btn.classList.toggle('liked');
+      count=liked?count+1:count-1;
+      btn.dataset.count=count;
+      btn.textContent=(liked?'♥ 已赞 ':'♥ 点赞 ')+count;
+      if(liked){showToast('已为这部色88内容点赞');}
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已加入色88收藏清单':'已从收藏清单移除');
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('#faqList .faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.parentElement;
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"色88",
+      "url":"https://example.com/se88",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://example.com/se88?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "name":"色88",
+      "description":"色88在线影视与高清视频聚合平台，提供栏目化片库、快速检索与收藏功能。",
+      "url":"https://example.com/se88"
+    }
+  ]
+}
+</script>
+</body>
+</html>
